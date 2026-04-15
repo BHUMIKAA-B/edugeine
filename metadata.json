@@ -1,0 +1,13 @@
+{
+  "name": "EduGenie",
+  "description": "An AI-powered educational companion featuring textbook simplification, image-to-concept mapping, emotional support chat, and adaptive learning modes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-driven learning",
+    "OCR textbook simplification",
+    "Emotional support chatbot",
+    "Visual progress tracking"
+  ]
+}
